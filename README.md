@@ -6,9 +6,13 @@
 
 ## 界面预览
 
-| 周课表 | 课程编辑与个性化 | 桌面组件 |
-| --- | --- | --- |
-| ![周课表](picture/Screenshot_1.png) | ![个性化设置](picture/Screenshot_2.png) | ![桌面组件](picture/all_widget.png) |
+| 周课表 | 今日课表 |
+| --- | --- |
+| ![周课表](picture/weekly-schedule.webp) | ![今日课表](picture/today-schedule.webp) |
+
+| 桌面组件 | 个性化配置 |
+| --- | --- |
+| ![桌面组件](picture/widgets.png) | ![个性化配置](picture/personalization.webp) |
 
 ## 功能
 
