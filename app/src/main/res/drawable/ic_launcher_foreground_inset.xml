@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:insetLeft="22dp"
+    android:insetTop="22dp"
+    android:insetRight="22dp"
+    android:insetBottom="22dp">
+    <bitmap
+        android:gravity="fill"
+        android:src="@drawable/icon_transparent"
+        android:tint="@color/icon_monet_foreground"
+        android:tintMode="src_in" />
+</inset>

@@ -1,0 +1,4 @@
+<bitmap xmlns:android="http://schemas.android.com/apk/res/android"
+    android:src="@drawable/icon_transparent"
+    android:tint="@android:color/white"
+    android:tintMode="src_in" />

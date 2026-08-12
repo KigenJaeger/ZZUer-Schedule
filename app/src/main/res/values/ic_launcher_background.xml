@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#A9B8AC</color>
+    <color name="icon_monet_background_start">#F4F6F4</color>
+    <color name="icon_monet_background_end">#F4F6F4</color>
+    <color name="icon_monet_foreground">#29302C</color>
+</resources>
